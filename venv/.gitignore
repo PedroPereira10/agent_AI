@@ -1,0 +1,20 @@
+# Ambiente virtual
+venv/
+env/
+
+# Variáveis de ambiente (NUNCA compartilhe!)
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Notas (dados locais)
+notas.txt
+
+# IDE
+.vscode/
+.idea/
+```
